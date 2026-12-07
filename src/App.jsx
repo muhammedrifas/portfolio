@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { 
   Sun, Moon, LayoutList, BookOpen, Code, Briefcase, Mail, 
-  Trophy, ArrowRight, Activity, Phone, Brain, Brush, FileUser, ThermometerSun, Calculator 
+  Trophy, ArrowRight, Activity, Phone, Brain, FileUser, ThermometerSun, Calculator, Gamepad, DollarSign, AudioWaveform
 } from 'lucide-react';
 import CricketGallery from "./components/CricketGallery";
 
@@ -226,13 +226,13 @@ const ExecutiveSummary = () => {
       <div className="relative">
         <TimelineItem 
           period="2026 – Present"
-          title="Front-End Web Developer & Freelance AI Trainer"
+          title="Full-Stack & Mobile Software Engineer"
           company="Independent / Alignerr"
           companyLogo="https://placehold.co/100x100/eeeeee/111111?text=A"
           bulletPoints={[
-            "Mastering full-stack software architecture (React, Node.js, PostgreSQL) through The Odin Project to build end-to-end applications.",
-            "Leveraging AI as a productivity multiplier to rapidly develop, code, and ship software across web, mobile, and desktop platforms.",
-            "Bridging the transition with flexible freelance work on Alignerr while actively shifting focus from training models to utilizing them for rapid engineering."
+            "Built and published multiple Android applications using Flutter and Firebase backends, leveraging AI-assisted development workflows to rapidly ship production software.",
+            "Mastered full-stack web architecture (React, Node.js, PostgreSQL) through The Odin Project to build end-to-end applications.",
+            "Bridged the transition with flexible freelance work on Alignerr while shifting focus from training AI models to utilizing them for rapid cross-platform engineering."
           ]}
         />
         <TimelineItem 
@@ -377,10 +377,10 @@ const NarrativeJourney = () => {
         align="right"
         imageSrc="https://www.theodinproject.com/assets/og-logo-2bdf3a30.png"
         text={[
-  "Recognizing that training models is ephemeral, I made a strategic decision to return to building software from the ground up. Instead of manually annotating data for AI, I am now focused on leveraging AI as a productivity multiplier to accelerate my own coding and development workflows.",
-  "After a brief recharge, I bridged the gap with flexible freelance work on Alignerr. This gave me the mental bandwidth to dive deep into full-stack development through The Odin Project, mastering both modern front-end technologies (React, Vite) and back-end architecture (Node.js, PostgreSQL).",
-  "This phase is about reclaiming the builder's mindset across the board—whether it is web applications, mobile apps, or desktop software. I am focused on translating complex logic into robust products, stepping into the next evolution of my career as a highly productive, AI-empowered Software Engineer."
-]}
+          "Recognizing that training models is ephemeral, I made a strategic decision to return to building software from the ground up. Instead of manually annotating data for AI, I am now focused on leveraging AI as a productivity multiplier to accelerate my own coding and shipping workflows.",
+          "After a brief recharge, I bridged the gap with flexible freelance work on Alignerr. This gave me the mental bandwidth to dive deep into full-stack web development through The Odin Project (React, Vite, Node.js, PostgreSQL) while simultaneously expanding into mobile engineering—building and publishing multiple Android apps with Flutter and Firebase backends.",
+          "This phase is about reclaiming the builder's mindset across the board—whether it is web applications, Android apps, or desktop software. I am focused on translating complex logic into real, shipped products as a highly productive, AI-empowered Software Engineer."
+        ]}
       />
 
       {/* Workshop Section */}
@@ -415,6 +415,34 @@ const NarrativeJourney = () => {
             icon={Brain} 
           />
           <ProjectCard 
+            title="Resumaze" 
+            category="Professional Resume Maker" 
+            status="Active" 
+            url="https://resumaze.netlify.app" 
+            icon={FileUser} 
+          />
+          <ProjectCard 
+            title="QwikScorer" 
+            category="Quick Android Cricket Scorer" 
+            status="Active" 
+            url="https://github.com/muhammedrifas/QwikScorer" 
+            icon={Gamepad} 
+          />
+          <ProjectCard 
+            title="FinFlow" 
+            category="Personal Finance Management Android App" 
+            status="Active" 
+            url="https://github.com/muhammedrifas/finflow" 
+            icon={DollarSign} 
+          />
+          <ProjectCard 
+            title="SonicForge" 
+            category="Multi utility Android Audio Manager." 
+            status="WIP" 
+            url="https://github.com/muhammedrifas/sonicforge" 
+            icon={AudioWaveform} 
+          />
+          <ProjectCard 
             title="E-kshanam" 
             category="Interactive Invitation Website Builder" 
             status="WIP" 
@@ -429,32 +457,11 @@ const NarrativeJourney = () => {
             icon={Activity} 
           />
           <ProjectCard 
-            title="Etch-a-Sketch" 
-            category="JS / UI Interactions" 
-            status="WIP" 
-            url="https://github.com/muhammedrifas/etch_a_sketch_grid" 
-            icon={Brush} 
-          />
-          <ProjectCard 
-            title="Resumaze" 
-            category="Easy Resume Maker" 
-            status="WIP" 
-            url="https://github.com/muhammedrifas/cv-builder" 
-            icon={FileUser} 
-          />
-          <ProjectCard 
             title="Weatherly" 
             category="Weather in Motion" 
             status="WIP" 
             url="https://github.com/muhammedrifas/weatherly" 
             icon={ThermometerSun} 
-          />
-          <ProjectCard 
-            title="Cricket Expense Manager" 
-            category="Player Expense Tracker" 
-            status="Offline Repo" 
-            url="https://github.com/muhammedrifas/cricket-team-management" 
-            icon={Trophy} 
           />
         </Reveal>
       </div>
